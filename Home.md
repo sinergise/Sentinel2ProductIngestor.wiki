@@ -1,2 +1,7 @@
-Welcome to the Sentinel2ProductIngestor wiki!
-[[Sentinel2Ingestor_Wishlist][Wishlist]]
+Wishlist for ingestor:
+* Scene list in CSV
+* Tile preview file in JPG 
+* * currently there is only in JP2
+* 
+
+
