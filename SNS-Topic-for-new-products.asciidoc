@@ -3,7 +3,7 @@ There is a public SNS topic that anyone can subscribe to for notifications of wh
 	ARN: arn:aws:sns:eu-west-1:214830741341:NewSentinel2Product
 
 Below is an example of the message:
-____
+----
 {
   "Type" : "Notification",
   "MessageId" : "6c32ad60-130a-5481-934e-e224fa8f4c81",
@@ -32,4 +32,5 @@ T
   "SigningCertURL" : "https://sns.eu-west-1.amazonaws.com/SimpleNotificationService-bb750dd426d95ee9390147a5624348ee.pem",
   "UnsubscribeURL" : "https://sns.eu-west-1.amazonaws.com/?Action=Unsubscribe&SubscriptionArn=arn:aws:sns:eu-west-1:214830741341:NewSentinel2Product:36321c31-6786-40d2-8f73-c7f0a11a070d"
 }
-____
+
+----
